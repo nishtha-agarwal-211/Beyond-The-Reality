@@ -1,41 +1,91 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  text-align: center;
+/* ── Global Reset ─────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
+  background: #111;
   min-height: 100vh;
-  background-color: #111;
-  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-family: 'Courier New', Courier, monospace;
+  color: white;
 }
 
+#root {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── App Shell ────────────────────────────────────────── */
 .app-container {
   display: flex;
   flex-direction: column;
   align-items: center;
-  position: relative;
 }
 
+/* ── Header above the canvas ──────────────────────────── */
 .game-header {
-  margin-bottom: 20px;
+  text-align: center;
+  margin-bottom: 16px;
 }
 
 .game-header h1 {
-  margin: 0;
   font-size: 2rem;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
+  font-weight: bold;
 }
 
+.game-header p {
+  font-size: 11px;
+  color: #555;
+  margin-top: 4px;
+  letter-spacing: 0.5px;
+}
+
+/* ── Game Stage: wraps canvas + all HUD overlays ─────── */
 .game-stage {
   position: relative;
   display: inline-block;
-  overflow: hidden;
   border-radius: 8px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+  box-shadow:
+    0 0 0 1px #222,
+    0 20px 60px rgba(0, 0, 0, 0.9);
 }
+
+/* ── Task Panel ───────────────────────────────────────── */
+.task-panel {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0, 0, 0, 0.72);
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 10px 14px;
+  z-index: 10;
+  min-width: 190px;
+}
+
+.task-panel h4 {
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #aaa;
+}
+
+.task-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.task-done    { color: #44cc44; }
+.task-pending { color: #fff; }
+.task-locked  { color: #555; }
