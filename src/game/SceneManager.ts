@@ -2,7 +2,7 @@ import { Player } from "./Player";
 import { Enemy } from "./Enemy";
 import { Interactable } from "./Interactable";
 
-export type SceneID = "CLASSROOM" | "COURTYARD" | "STREET" | "HOUSE";
+export type SceneID = "CLASSROOM" | "COURTYARD" | "STREET" | "HOUSE" | "IMAGINATION";
 
 export class SceneManager {
     public currentSceneId: SceneID = "CLASSROOM";
