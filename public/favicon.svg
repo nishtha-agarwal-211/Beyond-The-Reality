@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Glow filter for that psychological thriller vibe -->
+    <filter id="reality-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- High-concept shifted/overlapping triangles representing reality-switching -->
+  <g filter="url(#reality-glow)">
+    <!-- Base Reality: Solid Crimson Red Triangle -->
+    <polygon points="226,160 90,412 362,412" fill="#c0392b" fill-opacity="0.3" stroke="#c0392b" stroke-width="28" stroke-linejoin="round" />
+    
+    <!-- Shifted Reality: Hollow Cream White Triangle, offset top-right -->
+    <polygon points="286,100 150,352 422,352" fill="none" stroke="#f0ece4" stroke-width="28" stroke-linejoin="round" />
+    
+    <!-- Glitch Intersecting Dot / Core -->
+    <circle cx="256" cy="275" r="20" fill="#c0392b" />
+  </g>
+</svg>
